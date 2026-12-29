@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Break Time Billiards Terms of Use</title>
+<style>
+  :root {
+    --paper: #f7f4ee;
+    --ink: #1c1b19;
+    --felt: #1f6f4a;
+    --felt-ink: #ffffff;
+    --rail: #a63b3b;
+    --muted: #726c63;
+    --line: #e3ddd0;
+    --card: #ffffff;
+    --shadow: 0 1px 2px rgba(28,27,25,0.06), 0 8px 24px rgba(28,27,25,0.05);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #15130f;
+      --ink: #f0ece2;
+      --felt: #3fae7c;
+      --felt-ink: #0d1310;
+      --rail: #d98787;
+      --muted: #a39c8f;
+      --line: #2c2820;
+      --card: #1c1a15;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --paper: #15130f;
+    --ink: #f0ece2;
+    --felt: #3fae7c;
+    --felt-ink: #0d1310;
+    --rail: #d98787;
+    --muted: #a39c8f;
+    --line: #2c2820;
+    --card: #1c1a15;
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    padding: 64px 24px 96px;
+    margin: 0;
+  }
+
+  .doc { max-width: 680px; margin: 0 auto; }
+
+  .masthead {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 32px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .masthead img {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    box-shadow: var(--shadow);
+    flex-shrink: 0;
+  }
+
+  .masthead-text .eyebrow {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--felt);
+    margin: 0 0 6px;
+  }
+
+  .masthead-text h1 {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    margin: 0 0 4px;
+  }
+
+  .masthead-text .dates {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .intro { font-size: 18px; color: var(--ink); margin-bottom: 8px; }
+
+  section { margin-top: 44px; }
+
+  section .label {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--felt);
+    margin: 0 0 10px;
+  }
+
+  section h2 {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0 0 14px;
+  }
+
+  section p, section li { color: var(--ink); }
+  section p + p { margin-top: 14px; }
+
+  ul { margin: 14px 0 0; padding-left: 22px; }
+  li + li { margin-top: 8px; }
+  li::marker { color: var(--felt); }
+
+  strong { font-weight: 700; }
+
+  a {
+    color: var(--felt);
+    text-decoration-color: color-mix(in srgb, var(--felt) 40%, transparent);
+    text-underline-offset: 2px;
+  }
+  a:hover { text-decoration-color: var(--felt); }
+
+  .not-collected {
+    margin-top: 18px;
+    padding: 18px 20px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+  }
+
+  .not-collected .heading {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+    margin: 0 0 10px;
+  }
+
+  .not-collected ul {
+    columns: 2;
+    margin: 0;
+    padding-left: 18px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 14px;
+  }
+
+  .not-collected li { break-inside: avoid; color: var(--muted); }
+  .not-collected li::marker { color: var(--rail); }
+
+  .contact-card {
+    margin-top: 18px;
+    padding: 24px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  .contact-card .row {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 15px;
+  }
+  .contact-card .row:last-child { border-bottom: none; }
+  .contact-card .row .k { color: var(--muted); }
+  .contact-card .row .v { text-align: right; font-weight: 600; }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  footer a { color: var(--muted); }
+
+  @media (max-width: 480px) {
+    body { padding: 44px 18px 72px; }
+    .masthead { flex-direction: column; align-items: flex-start; gap: 14px; }
+    .not-collected ul { columns: 1; }
+  }
+</style>
+</head>
+<body>
+
+<div class="doc">
+  <div class="masthead">
+    <img src="logo.png" alt="Break Time Billiards logo" />
+    <div class="masthead-text">
+      <p class="eyebrow">Break Time Billiards</p>
+      <h1>Terms of Use</h1>
+      <p class="dates">Effective &amp; last updated: December 29, 2026</p>
+    </div>
+  </div>
+
+  <p class="intro">These terms apply when you use the Break Time Billiards app. In short: the app is free, information in it may be wrong or out of date, and you should only share photos you have the right to share.</p>
+
+  <section>
+    <p class="label">The basics</p>
+    <h2>Agreeing to These Terms</h2>
+    <p>These terms are between you and Jaime McLain, doing business as Chase's Software ("we" or "us"), who develops and publishes the app. If you don't agree with them, please don't use the app.</p>
+    <p>You must be at least 13 to use the app. If you're under 18, a parent or guardian must agree to these terms for you.</p>
+    <p>If you downloaded the app from Apple's App Store, <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple's standard license agreement</a> also applies.</p>
+  </section>
+
+  <section>
+    <p class="label">Please double-check</p>
+    <h2>Information in the App</h2>
+    <p>Hours, menus, prices, specials, events and table availability are for general information. They can be wrong, out of date or change without notice. Table availability is not a reservation. Contact Break Time before relying on anything important.</p>
+  </section>
+
+  <section>
+    <p class="label">Who does what</p>
+    <h2>Break Time Billiards</h2>
+    <p>Break Time Billiards runs the venue and is responsible for its food, drinks, merchandise, events, promotions and customer service. We provide the app and don't run or control any of those. Any purchase, tournament entry or visit is between you and Break Time, or the other company involved.</p>
+  </section>
+
+  <section>
+    <p class="label">If you share a photo</p>
+    <h2>Photos and Captions</h2>
+    <p>You keep ownership of what you share. You give us and Break Time Billiards free, non-exclusive permission to store, resize and show your photo, caption and first name in the app until the photo is removed.</p>
+    <p>You confirm that you took the photo or have permission to share it, and that the people in it agreed to it being shared. Don't share anything illegal, hateful, harassing, violent, sexual or that violates someone else's rights.</p>
+    <p>We or Break Time may decline or remove any photo and block a phone that breaks these rules. To report a photo, including one you believe uses your work without permission, tap its flag button or email us.</p>
+  </section>
+
+  <section>
+    <p class="label">Fair use</p>
+    <h2>Using the App</h2>
+    <p>Don't misuse the app, try to break into it, overload it, or use it to break the law.</p>
+  </section>
+
+  <section>
+    <p class="label">Outside the app</p>
+    <h2>Other Services</h2>
+    <p>The app links to or shows websites and services run by others, such as breaktimecary.com and maps. Their own terms apply, and we aren't responsible for them.</p>
+  </section>
+
+  <section>
+    <p class="label">No guarantees</p>
+    <h2>No Warranty</h2>
+    <p><strong>THE APP IS FREE AND PROVIDED "AS IS" AND "AS AVAILABLE". TO THE FULLEST EXTENT THE LAW ALLOWS, WE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. WE DON'T PROMISE THAT THE APP WILL BE ACCURATE, SECURE, ERROR-FREE OR ALWAYS AVAILABLE.</strong></p>
+  </section>
+
+  <section>
+    <p class="label">Limits</p>
+    <h2>Limit on Our Liability</h2>
+    <p><strong>TO THE FULLEST EXTENT THE LAW ALLOWS, WE ARE NOT LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOST DATA OR PROFITS, RELATED TO THE APP. OUR TOTAL LIABILITY RELATED TO THE APP WILL NOT EXCEED $50.</strong></p>
+    <p>Some places don't allow some of these limits, so they may not all apply to you. Nothing here limits liability that the law doesn't allow us to limit.</p>
+  </section>
+
+  <section>
+    <p class="label">If this changes</p>
+    <h2>Changes and Ending</h2>
+    <p>We may change or stop offering the app at any time. We may also update these terms, and will change the date at the top when we do. The updated terms apply to use of the app after that date. You can stop using the app at any time by deleting it.</p>
+  </section>
+
+  <section>
+    <p class="label">Legal</p>
+    <h2>Governing Law</h2>
+    <p>North Carolina law applies to these terms, unless the law where you live requires otherwise. If part of these terms can't be enforced, the rest still applies.</p>
+  </section>
+
+  <section>
+    <p class="label">Questions</p>
+    <h2>Contact</h2>
+    <p>For questions about this app or these terms, reach out to the developer:</p>
+    <div class="contact-card">
+      <div class="row"><span class="k">Developer</span><span class="v">Jaime McLain, Chase's Software</span></div>
+      <div class="row"><span class="k">Email</span><span class="v"><a href="mailto:chasessoftware@gmail.com">chasessoftware@gmail.com</a></span></div>
+      <div class="row"><span class="k">Break Time Cary</span><span class="v"><a href="tel:+19196150107">(919) 615-0107</a></span></div>
+    </div>
+  </section>
+
+  <footer>
+    Break Time Billiards &middot; Cary, NC &nbsp;·&nbsp;
+    <a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp;
+    <a href="support.html">Support</a>
+  </footer>
+</div>
+
+</body>
+</html>
